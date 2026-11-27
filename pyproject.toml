@@ -1,0 +1,28 @@
+[project]
+name = "estado-vital"
+version = "1.0.0"
+description = "Ablation testing de algoritmos, ajuste de hiperparámetros, balanceo de clases y grupos de variables para predecir el estado vital en un registro oncológico"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.12"
+keywords = ["machine-learning", "ablation-study", "class-imbalance", "oncology", "scikit-learn", "shap"]
+dependencies = [
+    "imbalanced-learn>=0.14.2",
+    "ipykernel>=7.3.0",
+    "jupyter>=1.1.1",
+    "lightgbm>=4.7.0",
+    "matplotlib>=3.11.1",
+    "numpy>=2.5.2",
+    "openpyxl>=3.1.5",
+    "pandas>=3.0.5",
+    "scikit-learn>=1.9.0",
+    "scipy>=1.18.1",
+    "seaborn>=0.13.2",
+    "shap>=0.54.1",
+    "xgboost>=3.4.1",
+]
+
+[build-system]
+requires = ["uv_build>=0.12.7,<0.13.0"]
+build-backend = "uv_build"

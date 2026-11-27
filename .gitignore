@@ -1,0 +1,23 @@
+# Datos: nunca se versionan (registro clínico con datos personales)
+data/*
+!data/README.md
+
+# Resultados generados por los cuadernos
+outputs/
+
+# Entorno y cachés
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+
+# Editores y sistema
+.vscode/
+.idea/
+.DS_Store
+*.swp
+.~lock.*
